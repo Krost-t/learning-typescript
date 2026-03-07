@@ -1,0 +1,37 @@
+# Dépendances (Packages)
+node_modules/
+
+# Builds et compilation (Express & React)
+dist/
+build/
+out/
+
+# Fichiers d'environnement (Sécurité)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs e débogage
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Fichiers système (OS)
+.DS_Store
+Thumbs.db
+
+# Configuration IDE (Optionnel)
+.vscode/
+.idea/
+
+# Tests
+coverage/
+
+# Fichiers temporaires
+*.tmp
+*.temp
